@@ -32,7 +32,14 @@ Tableau de bord : http://localhost:8000
 
 ## Résultats
 
-**[À COMPLÉTER : métriques mesurées avec `ml/evaluate.py` et captures du tableau de bord]**
+Évaluation du module Machine Learning avec `python -m ml.evaluate`, sur données générées :
+
+| Scénario | Résultat |
+|---|---|
+| Attaques à signature connue (rôle principal des règles) | 1 attaque sur 5 retrouvée par le modèle, 0 faux positif sur le trafic normal |
+| Anomalie volumétrique sans signature | Détectée, aucun faux positif signalé |
+
+Le modèle complète le moteur de règles, il ne le remplace pas. Ces résultats, sur de petits scénarios simulés, ne mesurent pas les performances sur un réseau réel.
 
 ## Limites
 
